@@ -3,7 +3,7 @@
   "name": "mcpecrets",
   "main": "src/index.ts",
   "compatibility_date": "2025-03-14",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": ["nodejs_compat", "enable_weak_ref"],
 
   // KV namespace for OAuth state and temporary callback tokens
   "kv_namespaces": [
